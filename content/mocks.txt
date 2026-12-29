@@ -1,4 +1,4 @@
-# The 2025-26 BOE074 paper with answers (questions paraphrased).
+# The solved 2025-26 BOE074 paper (questions paraphrased), then three predicted papers.
 # <qno> | <answer ids joined by +> | <question>
 @mock solved-2025-26 | Solved paper: BOE074, 2025-26 | The first AKTU paper in the 70-mark BOE074 format (Dec 2025), every question answered
 1a | u1s-renewable | What is meant by renewable energy?
@@ -23,3 +23,75 @@
 6b | u4-augment | Concentrators and augmenters: role in wind energy conversion and limitations.
 7a | u5-otec | OTEC: availability, working principle and major components.
 7b | u5-wave | Wave energy conversion: principle, construction, working, performance, limitations and applications.
+
+@mock mock-1 | Predicted paper 1: most likely | Built from the topics AKTU repeats most. A prediction from past papers, not an official paper
+1a | u1s-pveffect
+1b | u1s-materials
+1c | u2s-radiation
+1d | u3s-afc
+1e | u4s-seebeck
+1f | u5s-anaerobic
+1g | u5s-otec
+2a | u1-compare
+2b | u2-fpc
+2c | u3-mhd
+2d | u4-teg
+2e | u5-conversion
+3a | u1-plant
+3b | u1-pv
+4a | u2-types
+4b | u2-plant
+5a | u3-geoplant
+5b | u3-h2o2
+6a | u4-wind
+6b | u4-rotors
+7a | u5-otec
+7b | u5-biogas
+
+@mock mock-2 | Predicted paper 2: next most likely | Repeated questions that Paper 1 leaves out. A prediction from past papers, not an official paper
+1a | u1s-scope
+1b | u1s-poly
+1c | u2s-declination
+1d | u3s-geores
+1e | u3s-mhdtypes
+1f | u4s-cutin
+1g | u5s-methano
+2a | u1-resources
+2b | u2-focusing
+2c | u3-geores
+2d | u4-thermionic
+2e | u5-tidal
+3a | u1-array
+3b | u1-env
+4a | u2-storage
+4b | u2-pond
+5a | u3-mhdclosed
+5b | u3-mcfc
+6a | u4-site
+6b | u4-tefactors
+7a | u5-biomass
+7b | u5-otecopen
+
+@mock mock-3 | Predicted paper 3: numericals and rarer topics | Derivations, numericals and less-asked topics, for full preparation. Not an official paper
+1a | u1s-fill
+1b | u1s-module
+1c | u2s-insolation
+1d | u2s-cr
+1e | u3s-mhdprinciple
+1f | u4s-betz
+1g | u5s-tides
+2a | u1-grid
+2b | u2-radiation
+2c | u3-fctypes
+2d | u4-betz
+2e | u5-gasification
+3a | u1-num
+3b | u1-materials
+4a | u2-num
+4b | u2-tower
+5a | u3-geononelec
+5b | u3-mhd
+6a | u4-num
+6b | u4-augment
+7a | u5-num
+7b | u5-wave

@@ -50,6 +50,8 @@ One question per topic, highest chance first.
 
 {{newtopics}}
 
+> **Practise:** [Predicted paper 1](mock-1.html) uses the highest-chance topics, [paper 2](mock-2.html) the next group, and [paper 3](mock-3.html) the numericals and rarer topics.
+
 ## Method and limits
 
 - Questions are paraphrased; each paper has a source link.

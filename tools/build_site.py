@@ -104,6 +104,7 @@ NAV = [("index.html", "Home", "home"), ("analysis.html", "PYQ analysis", "chart"
        *[(f"unit-{n}.html", f"Unit {ROMAN[n]}", f"u{n}") for n in range(1, 6)],
        None,
        ("solved-2025-26.html", "Solved 2025-26 paper", "check"),
+       *[(f"mock-{n}.html", f"Predicted paper {n}", "clock") for n in range(1, 4)],
        None,
        ("guide.html", "Answer-writing guide", "pen")]
 ICONS = {
@@ -264,7 +265,7 @@ def unit_page(u):
 
 def pager(n):
     prev = f'<a class="btn" href="unit-{n - 1}.html">← Unit {ROMAN[n - 1]}</a>' if n > 1 else '<span></span>'
-    nxt = f'<a class="btn primary" href="unit-{n + 1}.html">Unit {ROMAN[n + 1]} →</a>' if n < 5 else '<a class="btn primary" href="solved-2025-26.html">Solved 2025-26 paper →</a>'
+    nxt = f'<a class="btn primary" href="unit-{n + 1}.html">Unit {ROMAN[n + 1]} →</a>' if n < 5 else '<a class="btn primary" href="mock-1.html">Try predicted paper 1 →</a>'
     return f'<nav class="pager">{prev}{nxt}</nav>'
 
 
@@ -307,7 +308,7 @@ def paper_page(m, solved=False):
             return f'<section class="psec"><h2>{title}</h2>{inner}</section>'
         return f'<section class="psec"><h2>{title}</h2><p class="cg"><b>{"1" if sec == "A" else "2"}.</b> {rule}</p><ol class="mqs">{"".join(qrow(q) for q in qs)}</ol></section>'
 
-    session = "2025-26" if solved else "2026-27 (mock)"
+    session = "2025-26" if solved else "2026-27 (PREDICTED, UNOFFICIAL)"
     body = f"""
 <div class="wrap page">
   <p class="eyebrow">{esc(m['sub'])}</p>
@@ -459,6 +460,7 @@ def home_page():
         units.append(f'<a class="ucard" href="unit-{u["n"]}.html" data-ids="{ids}"><span class="ubadge">{ROMAN[u["n"]]}</span>'
                      f'<h3>{esc(u["title"])}</h3><p>{len(longs)} long answers · {len(shorts)} short answers</p>'
                      f'<div class="bar"><i></i></div><span class="lbl sm muted">0 revised</span></a>')
+    mocks = "".join(f'<a class="kit" href="mock-{i + 1}.html"><span class="k">Predicted {i + 1}</span><h3>{esc(m["title"])}</h3><p>{esc(m["sub"])}</p></a>' for i, m in enumerate(DATA.mocks[1:]))
     nlong = sum(1 for e in DATA.entries.values() if e["kind"] != "short")
     nshort = sum(1 for e in DATA.entries.values() if e["kind"] == "short")
     nfig = sum(e["figs"] for e in DATA.entries.values())
@@ -469,7 +471,7 @@ def home_page():
       <p class="eyebrow">AKTU · B.Tech Open Elective · Semester VII</p>
       <h1>BOE074 Renewable Energy Resources</h1>
       <p class="lede">Unit-wise notes built from the syllabus and {len(DATA.main)} past AKTU papers. Every long answer has a definition, a labelled diagram, working, a table, limitations and a conclusion, ready for a 7-mark question.</p>
-      <div class="cta"><a class="btn primary big" href="unit-1.html">Start with Unit I</a><a class="btn big" href="analysis.html">See what repeats</a><a class="btn big" href="solved-2025-26.html">Solved 2025-26 paper</a></div>
+      <div class="cta"><a class="btn primary big" href="unit-1.html">Start with Unit I</a><a class="btn big" href="analysis.html">See what repeats</a><a class="btn big" href="mock-1.html">Predicted paper</a></div>
     </div>
     <div class="herofacts">
       <div><b>{nlong}</b><span>long answers</span></div>
@@ -494,6 +496,7 @@ def home_page():
     <div class="card"><h2 class="h3">Most expected long questions</h2><p class="muted sm">Highest-chance topic first, one question per topic. <a href="analysis.html">Full list →</a></p>{predicted(10)}<h3 class="h3">New or rare topics asked in 2025-26</h3><p class="muted sm">Asked in at most two of the five papers.</p>{new_topics()}</div>
     <div class="card"><h2 class="h3">Test yourself</h2>
       <a class="kit" href="solved-2025-26.html"><span class="k">Solved</span><h3>2025-26 BOE074 paper</h3><p>The first 70-mark paper, every question answered.</p></a>
+      <div class="kits one">{mocks}</div>
       <a class="kit" href="guide.html"><span class="k">Guide</span><h3>Diagrams and formulas to memorise</h3><p>Answer layout, time plan, one diagram per question and a formula sheet.</p></a>
     </div>
   </section>
@@ -534,7 +537,7 @@ def main():
     solved, mocks = (DATA.mocks + [None])[0], DATA.mocks[1:]
     if solved: pages["solved-2025-26.html"] = ("Solved 2025-26 paper", paper_page(solved, solved=True), "The AKTU BOE074 Renewable Energy Resources paper of 2025-26 with full answers.")
     for i, m in enumerate(mocks):
-        pages[f"mock-{i + 1}.html"] = (f"Mock paper {i + 1}", paper_page(m), f"BOE074 mock paper {i + 1} in the AKTU format with AKTU-style answers.")
+        pages[f"mock-{i + 1}.html"] = (f"Predicted paper {i + 1}", paper_page(m), f"BOE074 predicted paper {i + 1} in the 70-mark AKTU format, with answers.")
     for slug, (title, body, desc) in pages.items():
         write(slug, shell(slug, title, body, desc, css_url, js_url))
     open(os.path.join(OUT, ".nojekyll"), "w").close()

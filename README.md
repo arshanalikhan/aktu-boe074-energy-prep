@@ -21,13 +21,14 @@ End-semester theory paper (70 marks, 3 hours)
 | **PYQ analysis** | 5 AKTU papers (2021-22 to 2025-26) tagged by topic: heatmap, chance ranking, repeats |
 | **Past papers** | 122 past questions, paraphrased, filterable by unit and linked to answers and sources |
 | **Solved 2025-26 paper** | The first paper in the 70-mark BOE074 format, every question answered |
+| **Predicted papers 1–3** | Full 70-mark papers in the BOE074 pattern with a 3-hour timer and answers; unofficial, based on past-paper trends |
 | **Answer-writing guide** | Time plan, answer layout, diagram list and formula sheet |
 
 ## Project structure
 
 | Path | Responsibility |
 |---|---|
-| `content/` | The notes and data (edit these): `unit1.md` to `unit5.md`, `pyqs.txt`, `topics.txt`, `mocks.txt` (solved paper), `analysis.md`, `guide.md` |
+| `content/` | The notes and data (edit these): `unit1.md` to `unit5.md`, `pyqs.txt`, `topics.txt`, `mocks.txt` (solved and predicted papers), `analysis.md`, `guide.md` |
 | `src/` | `site.css` and `app.js` |
 | `tools/` | Build and parsing scripts |
 | `tests/check_content.py` | Checks topics, answer length, diagrams and paper pattern |
