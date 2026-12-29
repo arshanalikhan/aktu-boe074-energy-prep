@@ -1,0 +1,25 @@
+# The 2025-26 BOE074 paper with answers (questions paraphrased).
+# <qno> | <answer ids joined by +> | <question>
+@mock solved-2025-26 | Solved paper: BOE074, 2025-26 | The first AKTU paper in the 70-mark BOE074 format (Dec 2025), every question answered
+1a | u1s-renewable | What is meant by renewable energy?
+1b | u1s-pveffect | Define the photovoltaic effect.
+1c | u2s-radiation | What is solar radiation?
+1d | u2s-irradiance | Explain solar irradiance and sun peak hours.
+1e | u3s-afc | Write the reactions of an alkaline fuel cell.
+1f | u3s-nonelec | What is non-electrical geothermal conversion?
+1g | u5s-recycling | What is recycling?
+2a | u1-resources | Non-conventional energy resources: availability, classification, merits and demerits.
+2b | u2-fpc | Flat plate collector: construction, working, materials, applications and performance.
+2c | u3-geores | Geothermal resources: types, availability and distribution, with examples.
+2d | u4-teg | Thermo-electric conversion principle; working, performance and limitations of a generator.
+2e | u5-biomass | Biomass availability in India and its use for electricity, cooking and industry.
+3a | u1-plant | Solar cell power plant: layout, working, main components and limitations.
+3b | u1-array | Solar cell array: types, necessity, connections and large-scale use.
+4a | u2-focusing | Types of focusing collectors: principle, materials, applications and performance parameters.
+4b | u2-storage | Thermal energy storage methods for solar heating and cooling.
+5a | u3-mhd | MHD power plant: principle, construction, working and advantages, with diagram.
+5b | u3-h2o2 | Hydrogen-oxygen fuel cell: diagram, reactions, performance and limitations.
+6a | u4-site+u4-wind | Wind power sources, and site selection criteria for a WECS.
+6b | u4-augment | Concentrators and augmenters: role in wind energy conversion and limitations.
+7a | u5-otec | OTEC: availability, working principle and major components.
+7b | u5-wave | Wave energy conversion: principle, construction, working, performance, limitations and applications.

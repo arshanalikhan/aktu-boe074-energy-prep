@@ -1,0 +1,133 @@
+# AKTU Renewable Energy Resources papers. Questions are paraphrased; see the source link for the original paper.
+# <qno> | <topic ids, main first> | <question in short>
+@paper 2025-26 | BOE074 | 70 | main | Dec 2025 | https://ryzenstudy.com/papers/aktu-btech-sem-7-boe074-renewable-energy-resources-2025-26
+1a | u1.resources | Meaning of renewable energy.
+1b | u1.pv | Definition of the photovoltaic effect.
+1c | u2.radiation | What solar radiation is.
+1d | u2.radiation | Solar irradiance and sun peak hours.
+1e | u3.fuelcell | Reactions in an alkaline fuel cell.
+1f | u3.geononelec | Meaning of non-electrical geothermal conversion.
+1g | u5.recycling | Meaning of recycling.
+2a | u1.resources | Non-conventional energy resources: availability, classification, merits and demerits.
+2b | u2.fpc | Flat plate collector: construction, working, materials, uses and performance.
+2c | u3.geores | Geothermal resources: types, availability and distribution, with examples.
+2d | u4.te | Thermo-electric principle; working, performance and limitations of a thermo-electric generator.
+2e | u5.biomass | Availability of biomass in India and its use for electricity, cooking and industry.
+3a | u1.plant,u1.limits | Solar cell power plant: layout, working, components and limitations.
+3b | u1.array | Solar cell array: types, need, connections and large-scale use.
+4a | u2.focusing | Types of focusing collectors: principle, materials, uses and performance parameters.
+4b | u2.storage | Thermal energy storage methods for solar heating and cooling.
+5a | u3.mhd | MHD power plant: principle, construction, working and advantages, with diagram.
+5b | u3.fuelcell,u3.fcperf | Hydrogen-oxygen fuel cell: diagram, reactions, performance and limitations.
+6a | u4.wind,u4.site | Wind power sources and how to select a site for a WECS.
+6b | u4.augment | Concentrators and augmenters: role in wind energy conversion and limitations.
+7a | u5.otec | OTEC: availability, working principle and major components.
+7b | u5.wave | Wave energy conversion: principle, construction, working, performance, limitations and uses.
+
+@paper 2024-25 | KOE074 | 100 | main | Jan 2025 | https://cdn.aktuquestionpaper.com/btech-oe-7-sem-renewable-energy-resources-koe074-jan-2025.pdf
+1a | u1.compare | Fossil fuels versus non-fossil fuels.
+1b | u1.materials | Common materials used to make solar cells.
+1c | u1.pv | What a photovoltaic cell is.
+1d | u2.radiation | What solar radiation is.
+1e | u3.geores | What geothermal energy resources are.
+1f | u3.mhd | Key components of an MHD plant.
+1g | u4.te | Meaning of electromagnetic energy.
+1h | u4.rotors | Types of wind turbine rotors.
+1i | u5.biomass | Sources of biomass for energy.
+1j | u5.otec | Benefits and drawbacks of OTEC.
+2a | u1.env | Role of solar, wind, hydro and biomass in solving environmental problems.
+2b | u2.fpc | Liquid flat plate collector: construction and performance analysis.
+2c | u3.mhd | MHD and the role of its working fluid.
+2d | u4.te | Factors that affect the performance of thermo-electric devices.
+2e | u5.tidal | Advantages and disadvantages of tidal power plants.
+3a | u1.compare | Renewable and non-renewable resources and their key differences.
+3b | u1.limits | Challenges of connecting solar plants to the grid.
+4a | u2.focusing,u2.fpc | Types of solar collectors: principle, pros, cons and areas of use.
+4b | u2.storage | Importance of thermal storage; sensible heat storage in solids and liquids.
+5a | u3.geoplant | Working principle of a geothermal power plant with sketch.
+5b | u3.fcperf | Factors that influence fuel cell performance.
+6a | u4.rotors | Types of wind turbines; working of a horizontal axis turbine with sketch.
+6b | u4.te | Seebeck effect and its role in thermo-electric generation.
+7a | u5.biomass | Technologies for converting biomass into energy.
+7b | u5.otec | Working principle of open-cycle OTEC.
+
+@paper 2023-24 | KOE074 | 100 | main | Jan 2024 | https://jssaten.ac.in/assets/images/general/Question%20Paper/B.Tech.%207th%20Sem/2023-24/KOE074%20(1).pdf
+1a | u1.pv | The photovoltaic effect.
+1b | u1.materials | Properties of a polycrystalline silicon cell.
+1c | u2.radiation | Declination angle on 7 May of a leap year.
+1d | u2.radiation | Solar insolation and solar irradiance.
+1e | u2.radiation | Solar radiation and its benefits.
+1f | u3.fuelcell | Reactions in an alkaline fuel cell.
+1g | u4.te | The Seebeck effect.
+1h | u4.te | The Peltier effect.
+1i | u5.biogas | Two advantages of anaerobic digestion.
+1j | u5.tidal | Merits of tidal power.
+2a | u1.compare | Main features of renewable and non-renewable sources.
+2b | u2.plant | Central receiver tower and its temperature range.
+2c | u3.mhd | Closed-cycle MHD system with schematic.
+2d | u4.site,u4.wind | Site selection factors for wind farms; advantages of WECS.
+2e | u5.biogas,u5.biomass | Biogas plant: availability and conversion theory; energy from biomass.
+3a | u1.plant | Main elements of a PV system with diagram.
+3b | u2.plant | Solar thermal power plant with process flow diagram.
+4a | u2.fpc,u2.focusing | Classification of solar thermal collectors; flat plate collector details and advantages.
+4b | u2.pond | Solar pond electric power plant with cooling tower.
+5a | u3.geoplant | Working of geothermal plants and technical developments.
+5b | u3.fuelcell | Molten carbonate fuel cell: working, diagram and reactions.
+6a | u4.wind | Principle of wind energy conversion; handling fluctuating output.
+6b | u4.te | Performance and limitations of the thermo-electric generator.
+7a | u5.biogas | Factors affecting biogas generation; note on one biogas plant.
+7b | u5.otec | OTEC: principle, working, efficiency and environmental effects.
+
+@paper 2022-23 | KOE074 | 100 | main | Jan 2023 | https://www.mitmoradabad.edu.in/wp-content/uploads/2023/08/KOE074-2.pdf
+1a | u1.pv | Importance of solar cells.
+1b | u1.resources | Scope of renewable energy.
+1c | u2.radiation | Solar radiation and its benefits.
+1d | u2.radiation | Solar irradiance and sun peak hours.
+1e | u3.geores | Sources of geothermal energy.
+1f | u3.mhd | Types of MHD system.
+1g | u4.thermionic | Thermionic conversion.
+1h | u4.wind | Cut-in speed and tip speed ratio.
+1i | u5.biogas | Two advantages of anaerobic digestion.
+1j | u5.biogas | Methanogenesis.
+2a | u1.compare | Conventional energy resources compared with renewable energy.
+2b | u1.plant | Solar cell power plant and its applications.
+2c | u3.geores,u3.geononelec | Geothermal resources and their direct uses.
+2d | u5.tidal,u5.wave | Tidal and wave energy mechanisms.
+2e | u5.biomass,u5.biogas | Solid biomass, liquid biofuels and biogas generation.
+3a | u1.resources,u1.pv | Classification of renewable energy; direct conversion of solar radiation; parameters for high efficiency.
+3b | u2.plant | Solar thermal power plant with process flow diagram.
+4a | u2.fpc | Working and components of a flat plate collector.
+4b | u2.focusing | Solar concentrators and how they are made.
+5a | u3.geoplant | Flash steam and dry steam plants with flow diagrams.
+5b | u3.mhd | MHD generation: classification, diagrams and applications.
+6a | u4.wind,u4.rotors | Wind energy, its importance and windmill components.
+6b | u4.te | Thermo-electric conversion; performance and limitations of the generator.
+7a | u5.biogas | Anaerobic digestion and its process steps.
+7b | u5.otec | OTEC and its types.
+
+@paper 2021-22 | KOE074 | 100 | main | Jan 2022 | https://www.mitmoradabad.edu.in/wp-content/uploads/2023/08/KOE074.pdf
+1a | u1.pv | The photovoltaic effect.
+1b | u1.materials | Properties of a polycrystalline silicon cell.
+1c | u2.radiation | Declination angle on 7 May of a leap year.
+1d | u2.radiation | Solar constant and solar insolation.
+1e | u3.geores | Dry steam, wet steam and hot water geothermal systems.
+1f | u3.fuelcell | Reactions in an alkaline fuel cell.
+1g | u4.rotors | Short note on HAWT and VAWT.
+1h | u4.te | Seebeck and Peltier effects.
+1i | u5.recycling | Meaning of recycling.
+1j | u5.biogas | Floating drum and fixed dome plants: pros and cons.
+2a | u1.compare,u1.env | Features of renewable and non-renewable sources; importance against global warming.
+2b | u3.geores,u3.geononelec | Hydrothermal resources: classification and applications.
+2c | u3.mhd | Closed-cycle MHD system with schematic.
+2d | u4.te,u4.thermionic | Thermo-electric versus thermionic conversion; thermo-electric generator.
+2e | u5.biogas,u5.biomass | Biogas plant: availability and conversion theory; energy from biomass.
+3a | u1.array,u1.plant,u1.limits | PV arrays and charge controllers; pros and cons of PV conversion.
+3b | u2.apps | Direct and indirect applications of solar energy.
+4a | u2.fpc,u2.focusing | Classification of solar thermal collectors; flat plate collector details and advantages.
+4b | u2.pond | Solar pond electric power plant with cooling tower.
+5a | u3.geoplant | Working of geothermal plants and technical developments.
+5b | u3.fuelcell | Molten carbonate fuel cell: working, diagram and reactions.
+6a | u4.wind | Principle of wind energy conversion; handling fluctuating output.
+6b | u4.betz | Betz model: power extracted and condition for maximum power.
+7a | u5.gasification | Gasification of solid biomass: process, gas composition, heating value and uses.
+7b | u5.otec | OTEC: principle, working, efficiency and environmental effects.

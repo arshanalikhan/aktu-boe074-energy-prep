@@ -1,0 +1,9 @@
+# Generated site (built by tools/build_site.py and deployed by GitHub Actions)
+site/
+# Downloaded past-paper PDFs stay local
+pyqs/
+.claude/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

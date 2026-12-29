@@ -1,0 +1,36 @@
+# <id> | <unit> | <name>
+u1.resources | 1 | Non-conventional energy resources: meaning, scope, availability, classification, merits & demerits
+u1.compare | 1 | Renewable vs non-renewable (conventional) energy sources
+u1.env | 1 | Role of renewables in environment & global warming
+u1.pv | 1 | Photovoltaic effect & solar cell theory
+u1.materials | 1 | Solar cell materials
+u1.array | 1 | Solar cell array: module, series & parallel connection
+u1.plant | 1 | Solar cell power plant: PV system elements, charge controller, applications
+u1.limits | 1 | PV advantages, limitations & grid integration
+u2.radiation | 2 | Solar radiation: irradiance, solar constant, sun peak hours, declination
+u2.fpc | 2 | Flat plate collector: construction, materials, performance
+u2.focusing | 2 | Focusing (concentrating) collectors & types of collectors
+u2.plant | 2 | Solar thermal power plants, central receiver tower
+u2.pond | 2 | Solar pond & solar pond power plant
+u2.storage | 2 | Thermal energy storage for heating & cooling
+u2.apps | 2 | Applications & limitations of solar energy
+u3.geores | 3 | Geothermal resources: types, availability, distribution
+u3.geoplant | 3 | Geothermal power plants: dry steam, flash, binary
+u3.geononelec | 3 | Non-electrical (direct) geothermal use & environmental considerations
+u3.mhd | 3 | MHD power generation: principle, open & closed cycle, performance
+u3.fuelcell | 3 | Fuel cells: principle, types, reactions
+u3.fcperf | 3 | Fuel cell performance & limitations
+u4.te | 4 | Thermo-electric conversion: Seebeck & Peltier effects, generator, performance
+u4.thermionic | 4 | Thermionic conversion
+u4.wind | 4 | Wind power: sources, conversion principle, characteristics, windmill components
+u4.site | 4 | Site selection for wind farms
+u4.betz | 4 | Momentum theory & Betz limit
+u4.rotors | 4 | Classification of rotors: HAWT & VAWT
+u4.augment | 4 | Concentrators & augmenters
+u5.biomass | 5 | Biomass: availability & conversion technologies
+u5.biogas | 5 | Anaerobic digestion & biogas plants
+u5.gasification | 5 | Gasification of biomass
+u5.otec | 5 | Ocean Thermal Energy Conversion (OTEC)
+u5.wave | 5 | Wave energy
+u5.tidal | 5 | Tidal energy
+u5.recycling | 5 | Recycling & waste recycling plants
